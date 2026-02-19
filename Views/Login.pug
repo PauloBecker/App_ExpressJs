@@ -1,0 +1,27 @@
+head
+  meta(charset='utf-8')
+  title Login
+  link(rel='stylesheet', href='https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0-alpha.2/css/bootstrap.min.css')
+
+  body
+    p
+    .modal-dialog
+        .modal-content
+          
+          // Modal Body
+          .modal-body
+            //#editForm.form(role='form' method='GET' action='https://www.google.com/')
+            form(role='form' method='POST' action='/')
+              div.form-group
+                label(for='user') User:
+                input#name.form-control(type='text', placeholder='usuario' name='user')
+              div.form-group
+                label(for='password') Senha:
+                input#email.form-control(type='password', name='password')
+              button.btn.btn-primary(type="submit", name="asdf") Login
+          // Modal Footer
+          //.modal-footer
+            h4 footer
+
+    // footer
+    //p.foot.text-xs-center test
